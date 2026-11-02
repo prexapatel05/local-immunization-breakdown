@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Raw simulation output (one file exceeds GitHub's 100 MB limit)
+results/raw/
+
+# Downloaded datasets (see README for sources)
+data/*
+!data/README.md
+
+# Archives and LaTeX build files
+*.zip
+*.aux
+*.log
+*.out
